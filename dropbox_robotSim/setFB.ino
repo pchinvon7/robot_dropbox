@@ -13,7 +13,7 @@ void setF(int times)
         
         if(robot.adcRead(1) < robot.adcMD(1) && robot.adcRead(7) > robot.adcMD(7))
           {
-            do{Motor(-20, 30);}while(robot.adcRead(7) > robot.adcMD(7));
+            do{Motor(-30, 30);}while(robot.adcRead(7) > robot.adcMD(7));
             Motor(20, -20);
             delay(10);
             Motor(1, 1);
@@ -21,15 +21,15 @@ void setF(int times)
           }
         else if(robot.adcRead(7) < robot.adcMD(7) && robot.adcRead(1) > robot.adcMD(1))
           {
-            do{Motor(30, -20);}while(robot.adcRead(1) > robot.adcMD(1));
+            do{Motor(30, -30);}while(robot.adcRead(1) > robot.adcMD(1));
             Motor(-20, 20);
             delay(10);
             Motor(1, 1);
           }
         if(times > 1)
           {
-            Motor(-10, -10);
-            delay(100);
+            Motor(-20, -20);
+            delay(150);
             Motor(20, 20);
             delay(10);
             Motor(1, 1);
@@ -78,7 +78,7 @@ void setB(int times)
         if(times > 1)
           {
             Motor(20, 20);
-            delay(100);
+            delay(150);
             Motor(-10, -10);
             delay(20);
             Motor(1, 1);
