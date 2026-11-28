@@ -53,12 +53,12 @@ const uint16_t BOARD_BOOT_MELODY[][2] = { // {ความถี่ Hz, ระ�
 // LEGACY = ไดรเวอร์เดิม, DRV8874 = PH/EN โดย PMODE ต้องต่อ GND
 // ตัวอย่างเปลี่ยน A: PiperPico2::MotorDriver::DRV8874
 const PiperPico2::MotorDriver BOARD_MOTOR_DRIVERS[4] = {
-  PiperPico2::MotorDriver::LEGACY, // A: GPIO PWM 8
+  PiperPico2::MotorDriver::DRV8874, // A: GPIO PWM 8, PCA PH 0, nSLEEP 1
   PiperPico2::MotorDriver::LEGACY, // B: GPIO PWM 9
   PiperPico2::MotorDriver::DRV8874, // C: GPIO PWM 7, PCA PH 2, nSLEEP 3
   PiperPico2::MotorDriver::LEGACY  // D: GPIO PWM 6
 };
-const bool BOARD_MOTOR_REVERSED[4] = {false, false, false, false};
+const bool BOARD_MOTOR_REVERSED[4] = {true, false, false, false};
 
 // 2) ช่วงพัลส์ Servo รายช่อง หน่วยไมโครวินาที (us)
 // ตัวเลข 1000–2000 เป็นค่าตัวอย่าง ต้องปรับตาม Servo และกลไกจริง

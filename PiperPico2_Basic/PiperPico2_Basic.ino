@@ -37,7 +37,19 @@ void setup() {
   // robot.motor('A', 60);
   // robot.motor('C', 60);
 
-      fw(80, 80, 1.2, 350, 0, 0);
+      fw(80, 80, 1.2, 200, 0, 0);
+      fw(80, 80, 1.2, 300, 0, 90);
+      fw(80, 80, 1.2, 300, 0, 0);
+
+      Sfw(50, 50, 1.2, 50, 0);
+      
+      delay(500);
+
+      bw(80, 80, 1.2, 200, 0, 0);
+      bw(80, 80, 1.2, 500, 0, -90);
+      bw(80, 80, 1.2, 300, 0, 0);
+      bw(80, 80, 1.2, 300, 0, 90);
+      bw(80, 80, 1.2, 200, 0, 0);
 
   
 
@@ -50,8 +62,9 @@ void setup() {
 }
 
 void loop() {
-  if (boardReady && readGyroYaw(yaw)) {
-    Serial.println(yaw);
-  }
+  // if (boardReady && readGyroYaw(yaw)) {
+  //   Serial.println(yaw);
+  // }
+  // Serial.println(robot.adcRead(8));
   delay(30);
 }
